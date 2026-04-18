@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pyserial
+numpy
+python-multipart
+# tensorflow # Optional, only if real validation is needed

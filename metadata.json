@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Remix: MemOS Studio",
+  "description": "TinyML RAM Profiler for embedded engineers. Find minimum tensor arena sizes and profile inference performance with AI-powered insights.",
+  "requestFramePermissions": []
+}

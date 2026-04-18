@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg: #0a0d0f;
+  --color-surface: #0f1318;
+  --color-raised: #161c22;
+  --color-panel: #111519;
+  --color-border: #1e2730;
+  --color-border2: #253040;
+  --color-accent: #00e5a0;
+  --color-accent-dim: rgba(0, 229, 160, 0.12);
+  --color-accent-glow: rgba(0, 229, 160, 0.06);
+  --color-blue: #3b8fd4;
+  --color-amber: #e3a84a;
+  --color-danger: #e05555;
+  --color-text: #c8d8e8;
+  --color-text2: #6a8099;
+  --color-text3: #3d5268;
+
+  --radius-sm: 3px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+  
+  html, body, #root {
+    @apply h-full bg-bg text-text overflow-hidden;
+    font-family: var(--font-sans);
+    font-size: 13px;
+  }
+
+  /* Custom Scrollbars */
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border2 rounded-full;
+  }
+
+  /* Monospace for data */
+  .mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer utilities {
+  .text-shadow-accent {
+    text-shadow: 0 0 8px rgba(0, 229, 160, 0.4);
+  }
+}
