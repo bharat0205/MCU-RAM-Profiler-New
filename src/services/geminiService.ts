@@ -1,8 +1,9 @@
 import { GoogleGenAI } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY || (window as any).GEMINI_API_KEY || "" });
+const apiKey = import.meta.env.VITE_GEMINI_API_KEY || (window as any).GEMINI_API_KEY || "";
+const ai = new GoogleGenAI({ apiKey });
 
-if (!process.env.GEMINI_API_KEY && !(window as any).GEMINI_API_KEY) {
+if (!apiKey) {
   console.warn("GEMINI_API_KEY is not defined. AI features may return 401 Unauthorized.");
 }
 

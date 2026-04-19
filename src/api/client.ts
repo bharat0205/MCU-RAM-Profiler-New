@@ -34,4 +34,5 @@ export const api = {
   connectHardware: (port: string) => client.post('/hardware/connect', { port }),
   validateHardware: (config: any) => client.post('/validate/hardware', config),
   validateSoftware: (config: any) => client.post('/validate', config),
+  convertModel: (modelId: string) => client.get(`/convert/${modelId}`),
 };
